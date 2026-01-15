@@ -1,0 +1,8 @@
+Hi Manager,
+Here is the shopping report for this week:
+- Paper: €50
+- Pens: €20
+- Coffee: €15
+- Snacks: €10
+Best regards,
+Assistant
